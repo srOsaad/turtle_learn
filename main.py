@@ -1,6 +1,8 @@
 import turtle
 
 x = turtle.Turtle()
+x.hideturtle()
+x.speed(0)
 y = 1000
 z = 1
 a = 360.0 
